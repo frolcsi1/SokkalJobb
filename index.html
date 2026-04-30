@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="hu-HU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOKKAL JOBB</title>
+</head>
+<body style="background-color: lightgreen;">
+    <input id="btn" type="button" value="Kezdés" style="padding: 20px;border-radius: 20px;background: lightblue;border: 3px solid darkblue;color: darkblue;" onclick="Start();">
+    <h1 id="text" style="font-size: 13vw; text-align: center; margin: 0; display: none;">SOKKAL JOBB</h1>
+
+    <script>
+        function Start() {
+            document.querySelector("#btn").style.display = "none";
+            const audio = new Audio('./sokkalJobb.mp3');
+            audio.volume = 1.0;
+            document.querySelector("#text").style.display = "block";
+            audio.play();
+        }
+    </script>
+</body>
+</html>
